@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>JavaScript 이벤트 실습</title>
+  </head>
+
+  <body>
+    <!-- 1. Event 실습 -->
+
+    <!-- 사용자가 클릭할 추천 버튼 -->
+    <button
+      type="button"
+      id="recommend-button"
+    >
+      영화 추천 받기
+    </button>
+
+    <!-- 추천 결과가 나타날 빈자리 -->
+    <p id="recommend-result"></p>
+<!-- 영화 찜 버튼 -->
+<button
+  type="button"
+  id="favorite-button"
+>
+  🤍 찜
+</button>
+    <hr />
+
+    <!-- 2. Form 실습 -->
+    <form id="search-form">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="영화 제목을 입력하세요"
+      />
+
+      <button type="submit">
+        검색
+      </button>
+    </form>
+<!-- 입력한 영화가 추가될 목록 -->
+<ul id="movie-list"></ul>
+    <script src="script.js"></script>
+  </body>
+</html>
