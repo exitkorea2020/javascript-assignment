@@ -49,3 +49,26 @@ console.log(`개봉일: ${releaseDate}`);
 console.log(
   `${title}는 ${releaseDate}에 개봉한 영화이며, 현재 평점은 ${voteAverage}점이고 ${voteCount}명이 평가했습니다.`,
 );
+
+// 서비스 이름: 글자이므로 String
+const serviceName = "AI Store";
+
+// 상품 가격: 숫자이므로 Number
+const productPrice = 39000;
+
+// 로그인 여부: 참 또는 거짓이므로 Boolean
+const isLoggedIn = true;
+
+// 장바구니 개수: 나중에 변경하므로 let
+let cartItemCount = 3;
+// AI Store의 서비스 이름을 출력
+console.log(serviceName);
+
+// 상품 가격을 출력
+console.log(productPrice);
+
+// 로그인 여부를 출력
+console.log(isLoggedIn);
+
+// 현재 장바구니 개수를 출력
+console.log(cartItemCount);
